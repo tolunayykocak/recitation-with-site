@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "translations": [
     {
       "id": "turkish_shahin",
@@ -13,14 +13,14 @@
       },
       "title": "Turkish Translation - Dr. Ali Ozek and others",
       "description": "Translated by Ali Ozek and others, developed under the supervision of Rowad Translation Center. The original translation is available for expressing opinion, evaluation, and continuous development.",
-      "version": "1.0.0",
-      "lastUpdate": 1495486800,
+      "version": "1.0.1",
+      "lastUpdate": 1797511452,
       "source": "QuranEnc.com",
       "url": "https://quranenc.com/en/browse/turkish_shahin",
       "footnotes": 0,
       "file": {
         "path": "turkish_shahin.json",
-        "sha256": "918f13a463f67fc02c513cca2fe01da78af4f8de14392dbe03746997828edfd2"
+        "sha256": "00cad72fbc7f46d293e28ab586a34be956085671ddb902acddae02c85900e95d"
       }
     },
     {
